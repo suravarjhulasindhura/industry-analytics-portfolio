@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn
+rank-bm25
+spacy>=3.8
+matplotlib
+jupyter
+# optional, for LLM answers
+anthropic
+openai

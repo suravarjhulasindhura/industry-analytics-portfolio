@@ -2,3 +2,5 @@ __pycache__/
 .ipynb_checkpoints/
 *.pyc
 .DS_Store
+
+02-amazon-rag-docs-assistant/data/amazon-s3-developer-guide/

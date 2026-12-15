@@ -5,6 +5,7 @@ End-to-end analytics and data science projects, each built around a **real probl
 | # | Company problem | Project | Methods | Headline result |
 |---|---|---|---|---|
 | 01 | **Google**: measuring ad effectiveness without cookies | [Marketing Mix Modeling & Budget Optimization](01-google-marketing-mix-modeling) | Adstock, Hill saturation, geo fixed effects, differential evolution, bootstrap, constrained optimization | +14.3% media-driven revenue from reallocating the same budget; 8.4% holdout MAPE |
+| 02 | **Amazon / AWS**: answering support questions from documentation | [RAG Support Assistant](02-amazon-rag-docs-assistant) | BM25, word embeddings, reciprocal rank fusion, query expansion, LLM prompting with citations, Hit@k / MRR evaluation | Correct page in the top 5 for 80% of customer questions at ~3 ms per query |
 
 Each folder contains a README with results, a fully executed notebook, reusable source code, data (or a download script), and figures.
 
