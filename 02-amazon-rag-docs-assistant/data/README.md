@@ -1,1 +1,0 @@
-The knowledge base is the [Amazon S3 Developer Guide](https://github.com/awsdocs/amazon-s3-developer-guide) source, published by Amazon Web Services under the Creative Commons Attribution-ShareAlike 4.0 International License. `download_docs.sh` clones it here at runtime; it is not redistributed in this repository.

@@ -1,1 +1,0 @@
-`geo_media.csv` is from Google's [Meridian](https://github.com/google/meridian) repository (`meridian/data/simulated_data/csv/geo_media.csv`), licensed under the Apache License 2.0. It is simulated data published for demonstrating marketing mix models.
